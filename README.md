@@ -30,6 +30,10 @@
   <img src="https://img.shields.io/badge/Secci%C3%B3n-N_|_Grupo_3-blueviolet?style=flat" alt="Grupo">
 </p>
 
+<p align="center">
+  <a href="https://drive.google.com/drive/folders/1ZAHBxgbtBRL6tY0DtD_YOUK5Dni405qe?usp=sharing" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Video-Ver_en_Google_Drive-EA4335?style=for-the-badge&logo=googledrive&logoColor=white" alt="Video"></a>
+</p>
+
 # Práctica No. 1 - Circuitos Combinacionales
 
 > **Universidad de San Carlos de Guatemala**  
@@ -41,9 +45,10 @@
 >
 > **Estudiante:** Gueslim Jhoans Fernández Rivera (201700900)  
 > **Estudiante:** David Antonio Meza Silva (202500708)  
-> **Estudiante:** _Nombre completo (carné)_  
-> **Estudiante:** _Nombre completo (carné)_  
-> **Estudiante:** _Nombre completo (carné)_
+> **Estudiante:** Brandon Augusto Gramajo Paniagua (202504449)  
+> **Estudiante:** José Daniel Tejaxún Xicón (202504673)  
+> **Estudiante:** José Andrés Díaz Maldonado (202505653)  
+> **Estudiante:** Diego Arturo López Chutan (202307806)
 
 # Visualizador de 7 Segmentos MUSA37
 
@@ -83,6 +88,7 @@ Por indicación del enunciado y aclaración del auxiliar, el visualizador es **u
 │   │   ├── P1_G03_Procedimiento_y_Armado.pdf
 │   │   └── montaje/        # Guía visual HTML con capturas paso a paso
 │   └── fotografias/        # Evidencia del montaje físico y de la simulación
+│                           # (el video está en Google Drive, ver «Video de la Práctica»)
 └── README.md               # Este archivo
 ```
 
@@ -161,6 +167,12 @@ node tinkercad/verificar.js   # el montaje de Tinkercad coincide con la netlist
 ## Documento Técnico
 
 El informe completo se encuentra en [`Practica 1/documentacion/P1_G03.pdf`](Practica%201/documentacion/P1_G03.pdf) e incluye la tabla de verdad, los mapas de Karnaugh reducidos, las funciones booleanas de cada segmento, los diagramas del circuito en Proteus y en protoboard, el equipo utilizado, el presupuesto, el aporte individual de cada integrante y las conclusiones.
+
+## Video de la Práctica
+
+El video explicativo del funcionamiento del circuito, con la participación de los 6 integrantes, está en esta carpeta de Google Drive:
+
+**[Ver el video en Google Drive](https://drive.google.com/drive/folders/1ZAHBxgbtBRL6tY0DtD_YOUK5Dni405qe?usp=sharing)**
 
 ---
 
