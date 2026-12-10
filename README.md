@@ -40,7 +40,7 @@
 > **Tutor:** Josué Antonio Cux Barrientos  
 >
 > **Estudiante:** Gueslim Jhoans Fernández Rivera (201700900)  
-> **Estudiante:** _Nombre completo (carné)_  
+> **Estudiante:** David Antonio Meza Silva (202500708)  
 > **Estudiante:** _Nombre completo (carné)_  
 > **Estudiante:** _Nombre completo (carné)_  
 > **Estudiante:** _Nombre completo (carné)_
