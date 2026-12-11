@@ -166,7 +166,7 @@ node tinkercad/verificar.js   # el montaje de Tinkercad coincide con la netlist
 
 ## Documento Técnico
 
-El informe completo se encuentra en [`Practica 1/documentacion/P1_G03.pdf`](Practica%201/documentacion/P1_G03.pdf) e incluye la tabla de verdad, los mapas de Karnaugh reducidos, las funciones booleanas de cada segmento, los diagramas del circuito en Proteus y en protoboard, el equipo utilizado, el presupuesto, el aporte individual de cada integrante y las conclusiones.
+El informe completo se encuentra en [`P1_ORGA_G03/Documentacion/P1_G03.pdf`] e incluye la tabla de verdad, los mapas de Karnaugh reducidos, las funciones booleanas de cada segmento, los diagramas del circuito en Proteus y en protoboard, el equipo utilizado, el presupuesto, el aporte individual de cada integrante y las conclusiones.
 
 ## Video de la Práctica
 
