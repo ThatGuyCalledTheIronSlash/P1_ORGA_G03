@@ -139,7 +139,7 @@ El presupuesto con los gastos totales del grupo está en el documento técnico.
 
 ### Simulación en Proteus
 
-1. Abrir `Practica 1/proteus/P1_G03_MUSA37.pdsprj` con **Proteus 8 Professional**.
+1. Abrir `P1_ORGA_G03/Proteus/MUSA37.pdsprj` con **Proteus 8 Professional**.
 2. Iniciar la simulación con el botón de reproducción.
 3. Recorrer los códigos 0000 a 0101 con el DIP switch y comprobar que el display muestre M, U, S, A, 3 y 7, con el punto encendido solo en 3 y 7.
 
