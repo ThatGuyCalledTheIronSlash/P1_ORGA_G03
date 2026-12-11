@@ -69,27 +69,24 @@ Por indicación del enunciado y aclaración del auxiliar, el visualizador es **u
 
 ```text
 .
-├── Practica 1/
-│   ├── documentacion/      # Documento técnico de la práctica
-│   │   └── P1_G03.pdf      # Informe completo en PDF (entregable)
-│   ├── proteus/            # Simulación del circuito
-│   │   └── P1_G03_MUSA37.pdsprj  # Proyecto único de Proteus 8 Professional
-│   ├── logica/             # Diseño lógico
-│   │   ├── musa37.py       # Tabla de verdad, mapas de Karnaugh y funciones (fuente de verdad)
-│   │   └── PROCEDIMIENTO.md  # Procedimiento completo de diseño y verificación
-│   ├── kicad/              # Esquemáticos y simulación eléctrica
-│   │   ├── generar.py      # Genera esquemáticos, netlist y conexiones; simula con ngspice
-│   │   ├── seccion_A.*     # Circuito mixto completo (.kicad_sch, .cir, _conexiones.csv)
-│   │   └── verificacion.txt  # Resultado de la simulación de los 6 códigos
-│   ├── tinkercad/          # Montaje en protoboard
-│   │   ├── guiado.js       # Generador del montaje guiado (2 placas + maqueta)
-│   │   └── verificar.js    # Compara el montaje con la netlist de KiCad
-│   ├── guia/               # Guía de armado
-│   │   ├── P1_G03_Procedimiento_y_Armado.pdf
-│   │   └── montaje/        # Guía visual HTML con capturas paso a paso
-│   └── fotografias/        # Evidencia del montaje físico y de la simulación
-│                           # (el video está en Google Drive, ver «Video de la Práctica»)
-└── README.md               # Este archivo
+├── P1_ORGA_G03/
+    ├── Documentacion/      # Documento técnico de la práctica
+    │   └── P1_G03.pdf      # Informe completo en PDF (entregable)
+    ├── Proteus/            # Simulación del circuito
+    │   └── MUSA37.pdsprj  # Proyecto único de Proteus 8 Professional
+    ├── Logica/             # Diseño lógico
+    │   ├── musa37.py       # Tabla de verdad, mapas de Karnaugh y funciones (fuente de verdad)
+    │   └── PROCEDIMIENTO.md  # Procedimiento completo de diseño y verificación
+    ├── Kicad/              # Esquemáticos y simulación eléctrica
+    │   ├── generar.py      # Genera esquemáticos, netlist y conexiones; simula con ngspice
+    │   ├── seccion_A.*     # Circuito mixto completo (.kicad_sch, .cir, _conexiones.csv)
+    │   └── verificacion.txt  # Resultado de la simulación de los 6 códigos
+    ├── Tinkercad/          # Montaje en protoboard
+    │   ├── guiado.js       # Generador del montaje guiado (2 placas + maqueta)
+    │   └── verificar.js    # Compara el montaje con la netlist de KiCad
+    └── fotografias/        # Evidencia del montaje físico y de la simulación
+    │                        # (el video está en Google Drive, ver «Video de la Práctica»)
+    └── README.md           # Este archivo
 ```
 
 ## Palabra Implementada
