@@ -169,7 +169,7 @@ El informe completo se encuentra en [`P1_ORGA_G03/Documentacion/P1_G03.pdf`] e i
 
 El video explicativo del funcionamiento del circuito, con la participación de los 6 integrantes, está en esta carpeta de Google Drive:
 
-**[Ver el video en Google Drive](https://drive.google.com/drive/folders/1ZAHBxgbtBRL6tY0DtD_YOUK5Dni405qe?usp=sharing)**
+**[Ver el video en Google Drive](https://drive.google.com/drive/folders/1b0QbONN95mhnTKqy98oIwmJ5JjqQNlcA)**
 
 ---
 
